@@ -122,4 +122,4 @@ Generated locally (not committed): `file_tools_csv/`, `gui_file_tools_settings.j
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
